@@ -73,7 +73,9 @@
       --shadow-hover: 0 16px 48px rgba(41, 96, 247, 0.22);
     }
 
-    * { transition: box-shadow 0.25s ease, transform 0.25s ease; }
+    .card, .badge-pill, .btn-theme, .btn-theme-outline, .grid-item {
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
 
     /* ── NAVBAR ────────────────────────────────────── */
     .navbar.sticky { backdrop-filter: blur(10px); }
@@ -377,10 +379,21 @@
 
     /* About intro row alignment */
     .about-intro-row {
-      align-items: center;
+      align-items: flex-start;
     }
     .about-intro-copy {
       text-align: left;
+    }
+    .about-intro-row .wow {
+      animation: none !important;
+      transform: none !important;
+    }
+    /* Hero name: solid blue highlight, no clip ghosting */
+    .page-home .caption-header h1 .fg-theme {
+      background: none !important;
+      -webkit-text-fill-color: #5eb8ff !important;
+      color: #5eb8ff !important;
+      text-shadow: none !important;
     }
 
     /* Tablet & below (≤992px) */
